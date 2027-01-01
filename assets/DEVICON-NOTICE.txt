@@ -1,4 +1,5 @@
-Icons in stack-code.svg and stack-ops.svg are from the Devicon project.
+Icons in stack-code.svg, stack-ops.svg, stack-code-light.svg and
+stack-ops-light.svg are from the Devicon project.
 Source https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6
 
     icons/python/python-original.svg

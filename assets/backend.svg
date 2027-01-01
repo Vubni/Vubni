@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="254" viewBox="0 0 1200 254" role="img"><title>Бэкенд от запроса до базы данных</title>
+<defs><clipPath id="frame"><rect width="1200" height="254" rx="22"/></clipPath></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="254" fill="#101b2e"/>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.7" fill="#7d92b8" opacity=".35"/></pattern></defs>
+<rect x="0" y="0" width="1200" height="128" fill="url(#dots)"/>
+<text x="186" y="171" text-anchor="middle" fill="#e7edf7" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="52" font-weight="700" letter-spacing="-2">api/</text>
+<text x="186" y="222" text-anchor="middle" fill="#6ce0c7" font-family="Inter,Helvetica Neue,Arial,sans-serif" font-size="38" font-weight="600" letter-spacing="0">HTTP-запросы</text>
+<rect x="278" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="304" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="330" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="356" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="382" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="408" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="434" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="460" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<rect x="486" y="69" width="15" height="7" fill="#6ce0c7" opacity="0.76"/>
+<path d="M477 54h9v9h9v9h9v1h-9v9h-9v9h-9" stroke="#6ce0c7" stroke-width="7" fill="none" opacity="1"/>
+<g transform="translate(186 72)">
+<g transform="translate(0 6)">
+<path d="M-48 -43h96v7h7v69h-7v7h-96v-7h-7v-69h7Z" fill="#e7edf7" opacity="1"/>
+</g>
+<path d="M-48 -43h96v7h7v69h-7v7h-96v-7h-7v-69h7Z" fill="#6ce0c7" opacity="1"/>
+<rect x="-47" y="-20" width="94" height="53" fill="#101b2e"/>
+<rect x="-43" y="-35" width="7" height="7" fill="#101b2e"/>
+<rect x="-31" y="-35" width="7" height="7" fill="#101b2e"/>
+<rect x="-19" y="-35" width="7" height="7" fill="#101b2e"/>
+<path d="M-31 -7l14 13-14 13M-6 18h32" stroke="#6ce0c7" stroke-width="7" fill="none" opacity="1"/>
+</g>
+<text x="600" y="171" text-anchor="middle" fill="#e7edf7" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="52" font-weight="700" letter-spacing="-2">functions/</text>
+<text x="600" y="222" text-anchor="middle" fill="#ffc783" font-family="Inter,Helvetica Neue,Arial,sans-serif" font-size="38" font-weight="600" letter-spacing="0">Логика сервиса</text>
+<rect x="692" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="718" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="744" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="770" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="796" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="822" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="848" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="874" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<rect x="900" y="69" width="15" height="7" fill="#ffc783" opacity="0.76"/>
+<path d="M891 54h9v9h9v9h9v1h-9v9h-9v9h-9" stroke="#ffc783" stroke-width="7" fill="none" opacity="1"/>
+<g transform="translate(600 72)">
+<g transform="translate(0 6)">
+<path d="M-48 -43h96v7h7v69h-7v7h-96v-7h-7v-69h7Z" fill="#e7edf7" opacity="1"/>
+</g>
+<path d="M-48 -43h96v7h7v69h-7v7h-96v-7h-7v-69h7Z" fill="#ffc783" opacity="1"/>
+<path d="M-26 -25h-9v20h-9v7h9v20h9M26 -25h9v20h9v7h-9v20h-9" stroke="#101b2e" stroke-width="6" fill="none" opacity="1"/>
+<text x="0" y="15" text-anchor="middle" fill="#101b2e" font-family="Inter,Helvetica Neue,Arial,sans-serif" font-size="53" font-weight="700" letter-spacing="0">ƒ</text>
+</g>
+<text x="1014" y="171" text-anchor="middle" fill="#e7edf7" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="52" font-weight="700" letter-spacing="-2">database/</text>
+<text x="1014" y="222" text-anchor="middle" fill="#b6acfc" font-family="Inter,Helvetica Neue,Arial,sans-serif" font-size="38" font-weight="600" letter-spacing="0">Работа с БД</text>
+<g transform="translate(1014 72)">
+<g transform="translate(0 6)">
+<path d="M-45 14h90v5h5v15h-5v5h-90v-5h-5v-15h5Z" fill="#e7edf7" opacity="1"/>
+</g>
+<path d="M-45 14h90v5h5v15h-5v5h-90v-5h-5v-15h5Z" fill="#b6acfc" opacity="1"/>
+<rect x="-36" y="23" width="9" height="8" fill="#101b2e"/>
+<rect x="-16" y="23" width="50" height="8" fill="#101b2e" opacity="0.69"/>
+<g transform="translate(0 6)">
+<path d="M-45 -13h90v5h5v15h-5v5h-90v-5h-5v-15h5Z" fill="#e7edf7" opacity="1"/>
+</g>
+<path d="M-45 -13h90v5h5v15h-5v5h-90v-5h-5v-15h5Z" fill="#b6acfc" opacity="1"/>
+<rect x="-36" y="-4" width="9" height="8" fill="#101b2e"/>
+<rect x="-16" y="-4" width="50" height="8" fill="#101b2e" opacity="0.69"/>
+<g transform="translate(0 6)">
+<path d="M-45 -40h90v5h5v15h-5v5h-90v-5h-5v-15h5Z" fill="#e7edf7" opacity="1"/>
+</g>
+<path d="M-45 -40h90v5h5v15h-5v5h-90v-5h-5v-15h5Z" fill="#b6acfc" opacity="1"/>
+<rect x="-36" y="-31" width="9" height="8" fill="#101b2e"/>
+<rect x="-16" y="-31" width="50" height="8" fill="#101b2e" opacity="0.69"/>
+</g>
+</g></svg>
