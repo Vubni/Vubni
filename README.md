@@ -1,78 +1,77 @@
-<h1 align="center">Привет, я Vubni 🚀</h1>
+![Vubni · Егор · Backend и SRE. Ночной город, редактор кода и кот на подоконнике](assets/night-shift.svg)
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Vubni&theme=tokyonight" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=Vubni&hide=contribs,prs&theme=tokyonight&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" />
-    </td>
-  </tr>
-</table>
+# Привет, я Егор!
 
-<h2>🧑‍💻 Обо мне</h2>
+Учусь на первом курсе **Центрального университета**. Пишу бэкенд на Python, делаю приложения на C++ и Qt, участвую в хакатонах. В финале **PROD 2026** работал над двумя проектами — своей платформой для A/B-тестов и командным сервисом кэшбэка.
 
-- Пишу backend на Python
-- Пишу десктопные приложения на C++ используя Qt
-- Есть опыт в ml разарботке
-- Участвую в хакатонах по промышленной разработке (последняя - хакатон PROD в Москве, был backend и ml разработчиком)
-- Участвовал в финале PROD 2026
-- Планирую изучить GO
+В 2022 году я начал писать голосового помощника Jarvis на Python. В 2025-м взялся переписывать клиент на C++ и столкнулся с забавной задачей. **Как научить помощника не перебивать меня?** Разница между «Джарвис» и «Джарвис, открой браузер» в моём коде — пауза в [350 миллисекунд](https://github.com/Vubni/jarvis-voice_user/blob/main/scripts/speech_recognition.cpp#L228-L253).
 
-<h2>🚀 Мои проекты</h2>
-
-- **[A/B Platform](https://github.com/Vubni/A-B-platform-PROD-final-2026)** - Платформа для автоматического A/B тестирования, создана в рамках индивидуального этапа финала PROD 2026
-- **[T-Cash - система кэшбэков](https://github.com/Vubni/T-Cash-PROD-FINAL-2026)** - Платформа с умным распределением категорий кэшбека, создана в рамках командного этапа финала PROD 2026 (backend часть)
-- **[Школа +](https://github.com/Vubni/School-hub?tab=readme-ov-file)** - Приложение для школ, включаект в себя: расписание, клубы по интересам, новости школы. (Backend) / 2025
-- **[Поступишка](https://github.com/Vubni/postupishka)** - Сайт для помощи с выбором вуза и помощью в поступлении на основе нейросетей. (Backend) / апрель 2025, в рамках буткемпа ЦУ
-- **[Джарвис телеграм бот](https://github.com/Vubni/Jarvis_in_chat)** - Аналог Aiogram. но без установки каких-либо приложений. Подключается как устойство по Telegram API и даёт возможности видеть удалённые сообщения и т.п. / 2024-2025
-- **[Джарвис головой ассистент](https://github.com/Vubni/jarvis-voice_server)** - голосовой помощник на C++. Распознавание речи на Vosk, работа с ChatGPT 5 для ответа (сервер на Python), GUI на QT (не дописан) / 2022-2025. 2022-2024 на Python, версия утеряня. 2025 - переписывание на C++
-
-<h2 align="center">🛠 Мои навыки</h2>
-
-<table align="center">
-  <tr>
-    <td align="center"><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.gnu.org/software/bash/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://developer.apple.com/xcode/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xcode-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://flask.palletsprojects.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored-dark.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.adobe.com/products/photoshop.html"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.figma.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://cloud.google.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://wordpress.com"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://wix.com"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wix-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://apple.com"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://ubuntu.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://kubernetes.io/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://pytorch.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" /></a></td>
-    <td align="center"><a href="https://huggingface.co/"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="36" height="36" /></a></td>
-  </tr>
-</table>
-
-<h2 align="center">🌐 Мои соц сети</h2>
+Сейчас меня особенно интересует **SRE**. Хочу уметь по логам одного запроса понять, где сломался сервис, и спроектировать API так, чтобы потерянный ответ не оборачивался повторной записью в базе.
 
 <p align="center">
-  <a href="https://github.com/Vubni">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" />
-  </a>
-  <a href="https://ru.stackoverflow.com/users/549950/vubni">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" />
-  </a>
-  <a href="https://t.me/egor_vubni">
-    <img src="icons/telegram.svg" width="32" />
-  </a>
+  <img src="assets/stack-code.svg" width="394" alt="Python, C++, Go, Qt">
+  <img src="assets/stack-ops.svg" width="394" alt="PostgreSQL, Docker, Linux, Git">
 </p>
+
+## Как я пишу бэкенд
+
+У меня есть [свой шаблон проекта](https://github.com/Vubni/A-B-platform-PROD-final-2026/blob/main/README.md?plain=1#L394-L413). Я дорабатывал его от проекта к проекту. В `api/` держу HTTP-обработчики, в `functions/` — правила сервиса, а в `database/` — работу с базой.
+
+В [«Школе+»](https://github.com/Vubni/School-hub) я реализовал расчёт [расписания на конкретный день](https://github.com/Vubni/School-hub/blob/main/functions/schedule.py#L15-L49). К обычной неделе нужно было применить замены уроков и учесть изменения в расписании звонков. В [«Поступишке»](https://github.com/Vubni/postupishka) на буткемпе ЦУ делал бэкенд для абитуриентов с [профориентационным опросом](https://github.com/Vubni/postupishka/blob/main/functions/specialization.py). Ту же структуру я взял с собой в финал PROD.
+
+## Три проекта изнутри
+
+[![01 · LOTTY · Открыть репозиторий платформы A/B-тестов](assets/lotty.svg)](https://github.com/Vubni/A-B-platform-PROD-final-2026)
+
+**Платформа A/B-тестов** · Индивидуальный этап финала PROD 2026
+
+Я спроектировал таблицы PostgreSQL и написал основную логику сервиса. API выбирает вариант эксперимента для пользователя, сохраняет решение и связывает с ним последующие события.
+
+Ещё я реализовал **автоматическую остановку эксперимента**. Для каждой защитной метрики можно задать интервал, порог и действие. Если значение превышает порог, платформа фиксирует причину и ставит эксперимент на паузу или возвращает контрольный вариант.
+
+[Выбор варианта](https://github.com/Vubni/A-B-platform-PROD-final-2026/blob/main/backend/functions/decide.py) · [Проверка метрик](https://github.com/Vubni/A-B-platform-PROD-final-2026/blob/main/backend/functions/guardrails.py#L141-L169) · [Тесты API](https://github.com/Vubni/A-B-platform-PROD-final-2026/blob/main/tests/test_decide_api.py)
+
+[![02 · T-Cash · Открыть репозиторий сервиса кэшбэка](assets/t-cash.svg)](https://github.com/Vubni/T-Cash-PROD-FINAL-2026)
+
+**Выбор категорий кэшбэка** · Командный этап финала PROD 2026
+
+Представь, что ты выбрал категории, нажал «Подтвердить» и в этот момент пропала связь. На сервере выбор уже сохранён. Что произойдёт, если нажать ещё раз?
+
+Я добавил в API поддержку `Idempotency-Key` и написал тесты. Чтобы два запроса одного пользователя не обрабатывались одновременно, использовал транзакционную блокировку в PostgreSQL. Если запрос повторился, возвращаю сохранённый ответ. Если с тем же ключом пришёл другой список категорий, API отвечает `409 Conflict`.
+
+[Мой коммит](https://github.com/Vubni/T-Cash-PROD-FINAL-2026/commit/f3cd44b7dca1872df47879051b41c0077bdc6975) · [Транзакция](https://github.com/Vubni/T-Cash-PROD-FINAL-2026/blob/dev/functions/selection.py#L182-L236) · [Тесты повторных запросов](https://github.com/Vubni/T-Cash-PROD-FINAL-2026/blob/dev/tests/unit/test_selection.py)
+
+[![03 · Jarvis · Открыть репозиторий голосового клиента](assets/jarvis.svg)](https://github.com/Vubni/jarvis-voice_user)
+
+**Голосовой помощник для Windows** · C++ / Qt / Vosk / Python
+
+Если просто позвать «Джарвис» и замолчать, помощник поздоровается. Если сразу продолжить «Джарвис, открой браузер», приветствие помешает. Поэтому я откладываю его на 350 мс и отменяю, если за это время распознаватель уже услышал продолжение.
+
+Клиент распознаёт речь локально через Vosk. На сервере я сначала ищу похожую команду этого пользователя в PostgreSQL. Если подходящей записи нет, передаю фразу языковой модели. Клиент остался экспериментальным.
+
+[Распознавание речи](https://github.com/Vubni/jarvis-voice_user/blob/main/scripts/speech_recognition.cpp) · [Сервер на Python](https://github.com/Vubni/jarvis-voice_server) · [Поиск команды](https://github.com/Vubni/jarvis-voice_server/blob/main/functions/commands.py#L62-L103)
+
+## Что ещё можно посмотреть
+
+**[Соседи · Диск](https://github.com/Vubni/diskcu-neighbors)** — Telegram Mini App для поиска соседей по общежитию. Чтобы разобраться с пустым экраном при запуске, я [связал события клиента и сервера](https://github.com/Vubni/diskcu-neighbors/commit/1e17dfb83e60a4d20cb5ccc968fd8fa7bbb9c49e) одним идентификатором. По нему можно увидеть, загрузилась ли страница, запустился ли JavaScript и что ответил API. [Проверка запуска](https://github.com/Vubni/diskcu-neighbors/blob/main/deploy/smoke.py)
+
+**[Redirect Verdict](https://github.com/Vubni/redirect-verdict)** — написал общий модуль для браузера и MCP-сервера. Он сравнивает две выгрузки коротких ссылок и находит пропавшие адреса, смену назначения и потерянные UTM-метки. [Открыть демо](https://redirect-verdict-vubni.vercel.app/)
+
+<details>
+<summary><strong>Ещё четыре проекта</strong> · Telegram, сети, тестирование и CLI</summary>
+
+- [Jarvis в Telegram](https://github.com/Vubni/Jarvis_in_chat) — модульный ассистент на aiogram и Telethon с переводом сообщений.
+- [Wi-Fi по комнатам](https://github.com/Vubni/wifi-room-check) — утилита на Swift для сравнения уровня сигнала, задержки и потерь до роутера.
+- [Site Check Lab](https://github.com/Vubni/site-check-lab) — четыре учебных стенда для воспроизведения сбоев форм и проверки в Chromium и WebKit.
+- [Subnet Contract Check](https://github.com/Vubni/subnet-contract-check) — Python CLI, который сравнивает два снимка каталога Chutes и проверяет, остались ли модели с нужными функциями и ценой.
+
+</details>
+
+<details>
+<summary><strong>About me in English</strong></summary>
+
+I'm Egor, a first-year student at Central University. I build Python backends and desktop apps in C++ and Qt. I’m especially interested in how services handle retries and how to trace a failed request across a client and a server.
+
+For the 2026 PROD finals, I designed the database and wrote the core logic of an A/B testing platform. On the T-Cash team, I implemented idempotent cashback category selection. My longest-running personal experiment is Jarvis, a voice assistant I started in Python and later began rewriting in C++.
+
+</details>
